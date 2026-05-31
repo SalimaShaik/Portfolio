@@ -54,7 +54,7 @@ Email: shaiksalima512@gmail.com
 ## 🔗 Live Website
 Add your deployed website link here:
 
-`https://your-live-link.com`
+`https://salimashaik.github.io/Portfolio/`
 
 ## 👩‍💻 Author
 Shaik Salima
