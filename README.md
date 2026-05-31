@@ -52,7 +52,7 @@ Completed internship under Microsoft Elevate initiative in collaboration with AI
 Email: shaiksalima512@gmail.com
 
 ## 🔗 Live Website
-Add your deployed website link here:
+
 
 `https://salimashaik.github.io/Portfolio/`
 
