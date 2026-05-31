@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shaik Salima Portfolio</title>
+
+<style>
+
+/* RESET */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+scroll-behavior:smooth;
+}
+
+/* BODY */
+
+body{
+min-height:100vh;
+color:white;
+
+background:linear-gradient(
+-45deg,
+#050505,
+#121212,
+#1c1c1c,
+#2a2a2a
+);
+
+background-size:400% 400%;
+animation:gradientMove 12s ease infinite;
+}
+
+@keyframes gradientMove{
+
+0%{
+background-position:0% 50%;
+}
+
+50%{
+background-position:100% 50%;
+}
+
+100%{
+background-position:0% 50%;
+}
+}
+
+/* HEADER */
+
+header{
+text-align:center;
+padding:50px 20px;
+}
+
+.profile-img{
+width:150px;
+height:150px;
+border-radius:50%;
+object-fit:cover;
+border:4px solid #00ffaa;
+box-shadow:0 0 20px rgba(0,255,170,0.4);
+margin-bottom:15px;
+}
+
+h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+header p{
+color:#d1d5db;
+font-size:18px;
+}
+
+/* SECTIONS */
+
+section{
+width:85%;
+margin:30px auto;
+padding:30px;
+
+background:rgba(255,255,255,0.08);
+
+backdrop-filter:blur(12px);
+
+border-radius:15px;
+
+border:1px solid rgba(255,255,255,0.1);
+
+box-shadow:0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* TITLES */
+
+h2{
+text-align:center;
+color:#00ffaa;
+font-size:32px;
+margin-bottom:30px;
+}
+
+/* TEXT */
+
+p,li{
+line-height:1.8;
+font-size:18px;
+color:#e5e7eb;
+}
+
+ul{
+padding-left:25px;
+}
+
+/* SKILLS */
+
+.skills{
+text-align:center;
+}
+
+.skills span{
+
+display:inline-block;
+padding:10px 18px;
+margin:8px;
+
+background:#00ffaa;
+color:black;
+
+border-radius:25px;
+font-weight:bold;
+}
+
+/* CARDS */
+
+.card-container{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:25px;
+}
+
+.card{
+
+width:350px;
+padding:25px;
+
+background:rgba(255,255,255,0.05);
+
+border-radius:15px;
+
+transition:.4s;
+
+border:1px solid rgba(255,255,255,.1);
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 0 20px rgba(0,255,170,.4);
+}
+
+.card h3{
+
+color:#00ffaa;
+margin-bottom:15px;
+}
+
+.card p{
+
+color:#d1d5db;
+}
+
+/* BUTTON */
+
+.repo-btn{
+
+display:inline-block;
+margin-top:15px;
+
+padding:10px 18px;
+
+background:#00ffaa;
+
+color:black;
+
+text-decoration:none;
+
+border-radius:25px;
+
+font-weight:bold;
+}
+
+.repo-btn:hover{
+transform:scale(1.05);
+}
+
+/* FOOTER */
+
+footer{
+
+text-align:center;
+padding:20px;
+
+margin-top:20px;
+
+color:#d1d5db;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<img src="profile.jpg" alt="Profile Photo" class="profile-img">
+
+<h1>Shaik Salima</h1>
+
+<p>Computer Science Engineering Student</p>
+
+</header>
+
+<section>
+
+<h2>About Me</h2>
+
+<p>
+I am a Computer Science Engineering student with a strong interest in Web Development, Data Analytics, and programming. 
+I am Passionate about creating user-friendly applications and exploring new technologies. 
+I Enjoys building practical projects that enhance technical and problem-solving skills. 
+Continuous learning and hands-on experience through internships and projects help strengthen knowledge in the software field. 
+Focused on growing as a skilled software professional and contributing to impactful solutions.
+</p>
+
+</section>
+
+<section>
+
+<h2>Education</h2>
+
+<ul>
+
+<li>B.Tech – CSE (2023–2027), CGPA: 9.45, Tirumala Engineering College</li>
+
+<li>Intermediate – MPC, Percentage: 97.2%, VIT Junior College</li>
+
+<li>School – SSC, Percentage: 94.6%, Sindhu High School</li>
+
+</ul>
+
+</section>
+
+<section>
+
+<h2>Skills</h2>
+
+<div class="skills">
+
+<span>HTML</span>
+<span>CSS</span>
+<span>C</span>
+<span>Java</span>
+<span>Python</span>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Internships</h2>
+
+<div class="card-container">
+
+<div class="card">
+
+<h3>Infosys Springboard Internship</h3>
+
+<p>
+Worked on Python-Based Stock & ETF Signal Generation Platform using RSI, MACD, and Moving Averages.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Power BI Internship</h3>
+
+<p>
+Completed internship under Microsoft Elevate initiative with AICTE focusing on data visualization and analytics.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>My Projects</h2>
+
+<div class="card-container">
+
+<div class="card">
+
+<h3>Weather App</h3>
+
+<p>
+Real-time weather application using API.
+</p>
+
+<a href="#" class="repo-btn">View Repo</a>
+
+</div>
+
+<div class="card">
+
+<h3>E-Commerce Analysis</h3>
+
+<p>
+Power BI dashboard for sales and customer insights.
+</p>
+
+<a href="#" class="repo-btn">View Repo</a>
+
+</div>
+
+<div class="card">
+
+<h3>Stock Signal Platform</h3>
+
+<p>
+Python-based signal generator using technical indicators.
+</p>
+
+<a href="#" class="repo-btn">View Repo</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Let's Connect</h2>
+
+<p>
+Open to learning opportunities, internships, and collaborations in Web Development and Technology.
+</p>
+
+<p>📧 Email: shaiksalima512@gmail.com</p>
+
+<p>📱 Phone: +91 9381849583</p>
+
+<p>💻 GitHub: github.com/SalimaShaik</p>
+
+<p>🔗 LinkedIn: linkedin.com/in/ShaikSalima</p>
+
+</section>
+
+<footer>
+
+© 2026 Shaik Salima | Portfolio Website
+
+</footer>
+
+</body>
+</html>
